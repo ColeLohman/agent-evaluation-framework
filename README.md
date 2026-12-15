@@ -1,4 +1,6 @@
 # Agent Evaluation Framework
+
+[![Offline checks](https://github.com/ColeLohman/agent-evaluation-framework/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/ColeLohman/agent-evaluation-framework/actions/workflows/tests.yml)
 **When does a previous review stop counting?**
 
 A supplier corrects its pilot count from 12 to 8. The agent's summary hasn't changed. Neither has the reviewer’s sign-off. But the source that supported both is different.
