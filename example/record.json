@@ -1,0 +1,85 @@
+{
+  "schema_version": "revision_bound_acceptance.v1",
+  "record_id": "pilot-review",
+  "created_at": "2026-01-02T15:00:00Z",
+  "purpose": "Check a fictional pilot summary",
+  "revisions": [
+    {
+      "ref": "input",
+      "role": "input",
+      "path": "input.txt",
+      "sha256": "303510419f20a17484cb7642fbeebfbcc4c8f870e3d26c558eeff59449032f73",
+      "hash_state": "measured",
+      "revision_label": "v1"
+    },
+    {
+      "ref": "producer",
+      "role": "producer",
+      "path": "producer.txt",
+      "sha256": "0feabcabaee59af0f88a773cd391cdfe888311bb699a717ccfec67f6cfec63ed",
+      "hash_state": "measured",
+      "revision_label": "v1"
+    },
+    {
+      "ref": "output",
+      "role": "output",
+      "path": "output.txt",
+      "sha256": "1da910fa1db417ddb88ddfd861d6cddbb47341d1b94ca8b3151295c7d5071aaa",
+      "hash_state": "measured",
+      "revision_label": "v1"
+    }
+  ],
+  "acquisition_events": [
+    {
+      "id": "read",
+      "owner_scope": "demo",
+      "input_refs": [
+        "input"
+      ],
+      "processing_at": "2026-01-02T14:00:00Z",
+      "replay_status": "cache_replay",
+      "freshness_classification": "cache_only",
+      "live_read_proven": false,
+      "notes": "Offline example, not a new observation."
+    }
+  ],
+  "consumer_checks": [
+    {
+      "artifact_type": "review_note",
+      "audience": "research",
+      "evidence_type": "text_comparison",
+      "filter": "robotics",
+      "route": "idea-lab",
+      "row_identity": "AX-01",
+      "selector": "summary",
+      "id": "review",
+      "scope_sha256": "32413c041df4037df24112d937ef41249440d605a84b12b5ddce72c8dab87aac",
+      "availability": "available",
+      "artifact_ref": "output",
+      "observed_sha256": "1da910fa1db417ddb88ddfd861d6cddbb47341d1b94ca8b3151295c7d5071aaa",
+      "status": "verified",
+      "verified_by": "synthetic reviewer",
+      "evidence_ref": "output",
+      "notes": "Simulated comparison, not a browser test."
+    }
+  ],
+  "sanitization_checks": [],
+  "claims": [
+    {
+      "id": "summary",
+      "statement": "The reviewed summary matches the recorded output revision.",
+      "status": "verified",
+      "evidence_refs": [
+        "input",
+        "producer",
+        "output"
+      ],
+      "consumer_check_refs": [
+        "review"
+      ],
+      "limitations": [
+        "No evidence of commercial orders."
+      ]
+    }
+  ]
+}
