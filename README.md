@@ -1,6 +1,9 @@
 # Agent Evaluation Framework
 
 [![Offline checks](https://github.com/ColeLohman/agent-evaluation-framework/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/ColeLohman/agent-evaluation-framework/actions/workflows/tests.yml)
+
+[Project map](https://github.com/ColeLohman) · [Engineering Notes](https://colelohman.github.io/loh-down-command-center/case-studies/) · [Release history](CHANGELOG.md)
+
 **When does a previous review stop counting?**
 
 A supplier corrects its pilot count from 12 to 8. The agent's summary hasn't changed. Neither has the reviewer’s sign-off. But the source that supported both is different.
@@ -56,3 +59,9 @@ A valid record is not a judgment about writing quality, financial accuracy or au
 Use trusted records in an isolated, static fixture directory. Measured file checks reject absolute paths, parent traversal and links resolving outside the root. This is not a sandbox for hostile submissions.
 
 **Tests:** [record rules](tests/test_revision_bound_acceptance.py) and [revision and scope cases](tests/test_revision_bound_acceptance_matrix.py).
+
+## Engineering in practice
+
+[Who Tests the Tests?](https://colelohman.github.io/loh-down-command-center/case-studies/who-tests-the-tests.html) · How I verified that removing synthetic records preserved the rest of a real ledger.
+
+These notes describe the private system. This repository uses fictional examples.
